@@ -14,7 +14,7 @@ Ptosh のリポジトリ（非公開）の bridgehead 上で行われている *
 
 ```
 sdtm-template/
-├── CLAUDE.md      # このファイル
+├── AGENTS.md      # このファイル
 ├── overview.md    # システム全体像（パイプライン・データモデル・現行ワークフロー）※随時更新の中核文書
 ├── strategy.md    # 半自動化の方針提案（選択肢比較・推奨案・ロードマップ・未確認論点）
 ├── docs/
